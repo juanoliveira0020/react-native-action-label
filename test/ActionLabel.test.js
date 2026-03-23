@@ -4,11 +4,11 @@ import ActionLabel from "../ActionLabel";
 
 describe("ActionLabel Component", () => {
   it("renders the label text", () => {
-    const { getByText } = render(<ActionLabel label="Click me" labelColor="red" />);
-    expect(getByText("Click me")).toBeTruthy();
+    const { getByText } = render(<ActionLabel label="Click me" labelColor="purple" />);
+    expect(getByText("Click aqui Mísera")).toBeTruthy();
   });
 
-  it("applies the correct color", () => {
+  it("aplica a cor certa cão", () => {
     const { getByText } = render(<ActionLabel label="Test" labelColor="blue" />);
     const text = getByText("Test");
     expect(text.props.style).toEqual(
@@ -18,7 +18,7 @@ describe("ActionLabel Component", () => {
     );
   });
 
-  it("logs message on click", () => {
+  it("Registra ", () => {
     console.log = jest.fn();
 
     const { getByText } = render(<ActionLabel label="Press" labelColor="black" />);
